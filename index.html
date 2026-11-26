@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Пізнай бадмінтон: правила, користь і цікаві факти про цей динамічний вид спорту.">
+  <title>Бадмінтон — більше, ніж гра</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="На головну">SHUTTLE<span>.</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Відкрити меню" aria-expanded="false">☰</button>
+    <nav id="navMenu">
+      <a href="#about">Про спорт</a>
+      <a href="#rules">Правила</a>
+      <a href="#benefits">Переваги</a>
+      <a href="#facts">Факти</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Змінити тему">☾</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">ШВИДКІСТЬ · РЕАКЦІЯ · ТОЧНІСТЬ</p>
+        <h1>Бадмінтон —<br><span>більше, ніж гра.</span></h1>
+        <p class="hero-text">Спорт, у якому кожен розіграш — це поєднання тактики, швидкості та характеру.</p>
+        <a class="button" href="#about">Дізнатися більше <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Ілюстрація волана">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="shuttlecock"><div class="feathers"></div><div class="cork"></div></div>
+        <span class="art-label">PLAY<br>YOUR<br>GAME.</span>
+      </div>
+      <div class="hero-bottom"><span>01 / 04</span><span>ГРА ПОЧИНАЄТЬСЯ З ТЕБЕ</span></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-tag">01 — ЗНАЙОМСТВО</div>
+      <div class="section-main">
+        <h2>Що таке <span>бадмінтон?</span></h2>
+        <p class="lead">Бадмінтон — це ракетковий вид спорту, у якому гравці перекидають волан через сітку, намагаючись приземлити його на половині суперника.</p>
+        <p>Грати можна один на один (одиночна гра) або командами по двоє (парна гра). Попри прості на перший погляд правила, бадмінтон вимагає швидкої реакції, витривалості, координації та продуманої тактики.</p>
+      </div>
+      <div class="stats">
+        <div><strong>2</strong><span>формати гри</span></div>
+        <div><strong>21</strong><span>очко в одному геймі</span></div>
+        <div><strong>3</strong><span>гейми максимум у матчі</span></div>
+      </div>
+    </section>
+
+    <section class="section rules" id="rules">
+      <div class="section-tag">02 — ЯК ГРАТИ</div>
+      <div class="section-main">
+        <h2>Основні <span>правила</span></h2>
+        <div class="rule-grid">
+          <article class="rule-card"><b>01</b><h3>Початок</h3><p>Розіграш починається з подачі по діагоналі в правильне поле суперника.</p></article>
+          <article class="rule-card"><b>02</b><h3>Рахунок</h3><p>За кожен виграний розіграш гравець або пара отримує одне очко. Зазвичай гейм грають до 21 очка з перевагою у 2 очки.</p></article>
+          <article class="rule-card"><b>03</b><h3>Перемога</h3><p>Матч виграє той, хто першим здобуде перемогу у двох геймах.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits" id="benefits">
+      <div class="section-tag">03 — ЧОМУ ВАРТО</div>
+      <div class="section-main">
+        <h2>Більше, ніж <span>фізична форма</span></h2>
+        <div class="benefit-list">
+          <div><span>↗</span><p><strong>Швидкість реакції</strong><br>Допомагає швидше помічати зміни та приймати рішення.</p></div>
+          <div><span>◎</span><p><strong>Координація</strong><br>Розвиває баланс, точність рухів і контроль над тілом.</p></div>
+          <div><span>✦</span><p><strong>Тактичне мислення</strong><br>Вчить аналізувати гру та передбачати дії суперника.</p></div>
+          <div><span>＋</span><p><strong>Командна робота</strong><br>Парна гра розвиває комунікацію та взаємну підтримку.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="facts" id="facts">
+      <div class="section-tag">04 — ЦІКАВО ЗНАТИ</div>
+      <div>
+        <p class="eyebrow">МАЛЕНЬКИЙ ФАКТ</p>
+        <h2>Волан може рухатися<br><span>неймовірно швидко.</span></h2>
+        <p>Бадмінтон вважається одним із найшвидших ракеткових видів спорту. Саме тому гравцям потрібні миттєва реакція та точний контроль удару.</p>
+        <button class="button fact-button" id="factButton">Ще один факт <span>↻</span></button>
+        <p class="extra-fact" id="extraFact" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">SHUTTLE<span>.</span></a>
+    <p>Створено для навчального проєкту з інформатики · 2026</p>
+    <a href="#home" class="back-top">На початок ↑</a>
+  </footer>
+</body>
+</html>
